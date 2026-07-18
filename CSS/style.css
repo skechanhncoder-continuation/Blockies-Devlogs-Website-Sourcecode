@@ -1,0 +1,27 @@
+.Alert {
+    background-color: rgb(205, 0, 0);
+    border: solid 10px yellow;
+    top: 10%;
+}
+
+.Videos {
+    margin-top: 30px;
+    background-color: rgb(0, 136, 255);
+    border: solid 10px rgb(255, 0, 0);
+    top: 10%;    
+}
+
+body {
+    background-color: rgb(42, 48, 165);
+    text-align: center;
+}
+
+hr {
+    width: 500px;
+    color: black;
+}
+
+.OBWSP {
+    margin: -190px;
+    margin-right: 100px;
+}
